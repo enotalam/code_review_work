@@ -23,9 +23,9 @@ public class Calculator {
         return a * b;
     }
 
-    /** Вычисляет значение выражения (a + b) * c - d / e, используя методы выше. */
+    /** Вычисляет значение выражения (a - b) * c + d / e, используя методы выше. */
     public int solver() {
-        int a = 6, b = 4, c = 3, d = 20, e = 5;
-        return dif(times(add(a, b), c), div(d, e));
+        int a = 10, b = 4, c = 5, d = 30, e = 6;
+        return add(times(dif(a, b), c), div(d, e));
     }
 }
